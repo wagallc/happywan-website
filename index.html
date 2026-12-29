@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HappyWan — AI Video &amp; Image Generator for iOS</title>
+  <meta name="description" content="Create AI videos and images on iPhone with HappyWan. Start with a prompt, add references, or direct a scene from the first frame to the last.">
+  <meta name="theme-color" content="#08080b">
+  <meta name="apple-itunes-app" content="app-id=6529525848">
+  <meta property="og:title" content="HappyWan — AI Video &amp; Image Generator">
+  <meta property="og:description" content="Turn your words and photos into videos and images on iPhone.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/happywan.png">
+  <link rel="apple-touch-icon" href="assets/happywan.png">
+  <link rel="preload" as="font" type="font/ttf" href="assets/cabin-bold.ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="showcase.js" defer></script>
+</head>
+<body>
+  <header class="wrap bar">
+    <a href="./" class="brand"><img src="assets/wordmark.png" alt="HappyWan" width="533" height="81"></a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="support/">Support</a>
+      <a class="get" href="https://apps.apple.com/app/id6529525848">Get the app <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="intro">
+      <div class="copy">
+        <p class="kicker"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3c1 7 3 9 10 10-7 1-9 3-10 10C9 16 7 14 0 13 7 12 9 10 10 3ZM19 0c.6 3.5 1.5 4.4 5 5-3.5.6-4.4 1.5-5 5-.6-3.5-1.5-4.4-5-5 3.5-.6 4.4-1.5 5-5Z"/></svg> AI video &amp; image generator</p>
+        <h1 id="intro">A few words.<br><span>A whole scene.</span></h1>
+        <p class="lead">Create videos and images on your iPhone. Describe a scene, add a photo, and choose how the story moves.</p>
+        <div class="actions">
+          <a class="badge" href="https://apps.apple.com/app/id6529525848"><img src="assets/appstore.png" width="440" height="150" alt="Download on the App Store"></a>
+          <button class="preview" data-media="titan" aria-label="Play video preview" hidden><span class="play"></span>Watch preview</button>
+        </div>
+      </div>
+      <div class="gallery" aria-label="HappyWan examples">
+        <button class="art sea" data-media="tide" aria-label="Play video of a fisherman at sea" disabled><img src="assets/tide.webp" alt="A fisherman bracing against the waves"></button>
+        <button class="art mech" data-media="titan" aria-label="Play video of a robot at sunset" disabled><img src="assets/titan.webp" alt="A giant robot at sunset"></button>
+        <button class="art portrait" data-media="neon" aria-label="Enlarge neon portrait" disabled>
+          <img src="assets/neon.webp" alt="A portrait lit by a glowing violet visor" fetchpriority="high">
+          <span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6m16-10-6 6m-4 4-6 6"/></svg></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="features wrap" id="features" aria-labelledby="modes">
+      <h2 id="modes">Three ways to start</h2>
+      <div class="examples">
+        <article>
+          <button data-media="prompt" disabled aria-label="Preview a text prompt in motion"><img loading="lazy" src="assets/prompt.webp" width="480" height="370" alt="A portrait of a smiling girl"><span class="play"></span></button>
+          <h3>Start with words</h3>
+          <p>Describe a subject, a setting, and a mood. Turn your prompt into a still image or a moving scene.</p>
+        </article>
+        <article>
+          <button data-media="reference" disabled aria-label="Preview a video made with a photo reference"><img loading="lazy" src="assets/reference.webp" width="480" height="370" alt="A man putting on sunglasses beside the reference photo"><span class="play"></span></button>
+          <h3>Bring a photo to life</h3>
+          <p>Use a favorite shot as a reference. Tell HappyWan what should happen next, then pick a duration and aspect ratio.</p>
+        </article>
+        <article>
+          <button data-media="frames" disabled aria-label="Preview a transition between two frames"><img loading="lazy" src="assets/frames.webp" width="480" height="370" alt="An astronaut floating between the opening and closing frames"><span class="play"></span></button>
+          <h3>Direct the transition</h3>
+          <p>Set the first and last frames, then describe the movement that connects them.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="company"><img src="assets/happywan.png" width="50" height="50" alt="HappyWan"><div>Made by WAGA LLC<br><a href="mailto:abc@aiwaga.com">abc@aiwaga.com</a></div></div>
+    <nav aria-label="Footer"><a href="privacypolicy/">Privacy Policy</a><a href="terms-of-use/">Terms of Use</a><a href="support/">Contact Us</a></nav>
+  </footer>
+  <dialog aria-label="HappyWan preview">
+    <button type="button" class="close" aria-label="Close preview" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <div class="viewer"></div>
+  </dialog>
+</body>
+</html>
